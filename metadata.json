@@ -1,0 +1,6 @@
+{
+  "name": "Convite Formatura ABC - Colégio 12 de Outubro",
+  "description": "Convite virtual animado da Formatura ABC do Colégio 12 de Outubro - 19 de Dezembro às 19h.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
